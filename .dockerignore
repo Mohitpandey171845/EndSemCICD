@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.vscode
+npm-debug.log
+.env
+*.log
+Dockerfile
+docker-compose.yml
